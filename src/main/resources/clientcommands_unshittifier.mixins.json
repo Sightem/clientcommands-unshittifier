@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "priority": 2000,
+  "package": "agency.shitposting.clientcommandsunshittifier.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientCommandsMixin",
+    "ClientCommandsServerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

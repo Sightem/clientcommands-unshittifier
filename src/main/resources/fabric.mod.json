@@ -10,9 +10,9 @@
     "Sightem"
   ],
   "depends": {
-    "minecraft": "26.3",
-    "fabricloader": ">=0.19.5",
-    "clientcommands": ">=2.16.4"
+    "minecraft": "26.4",
+    "fabricloader": ">=0.20.1",
+    "clientcommands": ">=2.17"
   },
   "mixins": [
     "clientcommands_unshittifier.mixins.json"
